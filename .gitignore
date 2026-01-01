@@ -9,7 +9,15 @@
 # Node
 /node_modules
 npm-debug.log
+npm-debug.log*
 yarn-error.log
+# Nota: package-lock.json DEBE estar en el repo para versiones consistentes
+# yarn.lock y pnpm-lock.yaml solo si usas esos gestores
+
+# Logs
+logs
+*.log
+*.log.*
 
 # IDEs and editors
 .idea/
@@ -29,14 +37,40 @@ yarn-error.log
 .history/*
 
 # Miscellaneous
-/.angular/cache
+/.angular
+.angular/
 .sass-cache/
 /connect.lock
 /coverage
 /libpeerconnection.log
 testem.log
 /typings
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.local
+
+# Testing
+.nyc_output
+
+# Certificates and keys
+*.pem
+*.key
+*.cert
+
+# Cache directories
+.cache/
+.parcel-cache/
 
 # System files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+*~
